@@ -42,16 +42,16 @@ then i read the diff anyway.
 <div align='center'>
 <a href='https://github.com/anuraghazra/github-readme-stats'>
 <picture>
-<source media='(prefers-color-scheme: dark)' srcset='https://github-readme-stats.vercel.app/api?username=rliuup&amp;show_icons=true&amp;theme=dark'>
-<source media='(prefers-color-scheme: light)' srcset='https://github-readme-stats.vercel.app/api?username=rliuup&amp;show_icons=true&amp;theme=default'>
-<img height='180em' alt='GitHub stats for rliuup' src='https://github-readme-stats.vercel.app/api?username=rliuup&amp;show_icons=true&amp;theme=default'>
+<source media='(prefers-color-scheme: dark)' srcset='https://github-readme-stats-fast.vercel.app/api?username=rliuup&amp;show_icons=true&amp;theme=dark'>
+<source media='(prefers-color-scheme: light)' srcset='https://github-readme-stats-fast.vercel.app/api?username=rliuup&amp;show_icons=true&amp;theme=default'>
+<img height='180em' alt='GitHub stats for rliuup' src='https://github-readme-stats-fast.vercel.app/api?username=rliuup&amp;show_icons=true&amp;theme=default'>
 </picture>
 </a>
 <a href='https://github.com/anuraghazra/github-readme-stats'>
 <picture>
-<source media='(prefers-color-scheme: dark)' srcset='https://github-readme-stats.vercel.app/api/top-langs/?username=rliuup&amp;layout=compact&amp;langs_count=8&amp;theme=dark'>
-<source media='(prefers-color-scheme: light)' srcset='https://github-readme-stats.vercel.app/api/top-langs/?username=rliuup&amp;layout=compact&amp;langs_count=8&amp;theme=default'>
-<img height='180em' alt='Top languages for rliuup' src='https://github-readme-stats.vercel.app/api/top-langs/?username=rliuup&amp;layout=compact&amp;langs_count=8&amp;theme=default'>
+<source media='(prefers-color-scheme: dark)' srcset='https://github-readme-stats-fast.vercel.app/api/top-langs/?username=rliuup&amp;layout=compact&amp;langs_count=8&amp;theme=dark'>
+<source media='(prefers-color-scheme: light)' srcset='https://github-readme-stats-fast.vercel.app/api/top-langs/?username=rliuup&amp;layout=compact&amp;langs_count=8&amp;theme=default'>
+<img height='180em' alt='Top languages for rliuup' src='https://github-readme-stats-fast.vercel.app/api/top-langs/?username=rliuup&amp;layout=compact&amp;langs_count=8&amp;theme=default'>
 </picture>
 </a>
 </div>
@@ -117,8 +117,8 @@ then i read the diff anyway.
 
 <p align="left">
 <a href="https://github.com/rliuup">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/?username=rliuup&count_private=true&show_icons=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rliuup&layout=compact&langs_count=8&hide=HCL"/>
+  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api/?username=rliuup&count_private=true&show_icons=true"/>
+  <img height="180em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=rliuup&layout=compact&langs_count=8&hide=HCL"/>
 </a>
 </p>
 
