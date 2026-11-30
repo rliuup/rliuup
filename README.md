@@ -1,3 +1,8 @@
+<div align='center'>
+  <h1>Hi there 👋</h1>
+  <p>I build software at UiPath and keep AI honest, one diff at a time.</p>
+</div>
+
 ### hey, i'm ruilin
 
 based in bellevue, wa. working @ **UiPath**.
@@ -16,6 +21,58 @@ then i read the diff anyway.
 ---
 
 *always in the middle of something.*
+
+### 🛠 Tech Stack
+
+![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
+![Shell](https://img.shields.io/badge/Shell-05122A?style=flat&logo=gnu-bash&logoColor=white)&nbsp;
+![Java](https://img.shields.io/badge/-Java-05122A?style=flat&logo=Java&logoColor=white)&nbsp;
+![Golang](https://img.shields.io/badge/-Golang-05122A?style=flat&logo=go&logoColor=white)&nbsp;
+![Kotlin](https://img.shields.io/badge/-Kotlin-05122A?style=flat&logo=kotlin)&nbsp;
+![Docker](https://img.shields.io/badge/-Docker-05122A?style=flat&logo=docker)&nbsp;
+![Spring](https://img.shields.io/badge/-Spring-05122A?style=flat&logo=spring&logoColor=white)&nbsp;
+![Kafka](https://img.shields.io/badge/-Kafka-05122A?style=flat&logo=apache-kafka)&nbsp;
+![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions%20-05122A?style=flat&logo=github-actions&logoColor=white)&nbsp;
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-05122A?style=flat&logo=postgresql)&nbsp;
+![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
+
+### 📊 GitHub Stats
+
+<div align='center'>
+<a href='https://github.com/anuraghazra/github-readme-stats'>
+<picture>
+<source media='(prefers-color-scheme: dark)' srcset='https://github-readme-stats.vercel.app/api?username=rliuup&amp;show_icons=true&amp;theme=dark'>
+<source media='(prefers-color-scheme: light)' srcset='https://github-readme-stats.vercel.app/api?username=rliuup&amp;show_icons=true&amp;theme=default'>
+<img height='180em' alt='GitHub stats for rliuup' src='https://github-readme-stats.vercel.app/api?username=rliuup&amp;show_icons=true&amp;theme=default'>
+</picture>
+</a>
+<a href='https://github.com/anuraghazra/github-readme-stats'>
+<picture>
+<source media='(prefers-color-scheme: dark)' srcset='https://github-readme-stats.vercel.app/api/top-langs/?username=rliuup&amp;layout=compact&amp;langs_count=8&amp;theme=dark'>
+<source media='(prefers-color-scheme: light)' srcset='https://github-readme-stats.vercel.app/api/top-langs/?username=rliuup&amp;layout=compact&amp;langs_count=8&amp;theme=default'>
+<img height='180em' alt='Top languages for rliuup' src='https://github-readme-stats.vercel.app/api/top-langs/?username=rliuup&amp;layout=compact&amp;langs_count=8&amp;theme=default'>
+</picture>
+</a>
+</div>
+
+### 🔥 Activity
+
+<div align='center'>
+<a href='https://github.com/DenverCoder1/github-readme-streak-stats'>
+<picture>
+<source media='(prefers-color-scheme: dark)' srcset='https://streak-stats.demolab.com/?user=rliuup&amp;theme=dark'>
+<source media='(prefers-color-scheme: light)' srcset='https://streak-stats.demolab.com/?user=rliuup&amp;theme=default'>
+<img height='180em' alt='Contribution streak for rliuup' src='https://streak-stats.demolab.com/?user=rliuup&amp;theme=default'>
+</picture>
+</a>
+<br>
+<picture>
+<source media='(prefers-color-scheme: dark)' srcset='https://komarev.com/ghpvc/?username=rliuup&amp;label=Profile%20views&amp;color=1f6feb&amp;style=flat'>
+<source media='(prefers-color-scheme: light)' srcset='https://komarev.com/ghpvc/?username=rliuup&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat'>
+<img alt='Profile views counter' src='https://komarev.com/ghpvc/?username=rliuup&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat'>
+</picture>
+</div>
 
 <!--### I'm a Software Developer living in US and working at [UiPath](https://www.uipath.com/).-->
 
